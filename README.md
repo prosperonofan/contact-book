@@ -1,4 +1,4 @@
-# Contact Book
+# contact book
 
 A simple command-line contact management application built with Python. It allows users to store, search, edit, delete and view contact information through an interactive menu.
 
