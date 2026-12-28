@@ -56,10 +56,15 @@ After launching the program, an interactive menu appears:
 
 Enter the corresponding number to perform an operation.
 
-## Storage
+## Data Storage
 
-Contacts are stored in memory while the application is running. They are not permanently saved, so they will be lost when the program closes.
+The application uses JSON-based file storage to preserve contact information between sessions.
 
+- Contacts are loaded automatically from `contacts.json` when the application starts.
+- New contacts and modifications are saved to the JSON file.
+- Existing contacts remain available when the application is restarted.
+
+The `contacts.json` file is created automatically when the application saves contacts for the first time.
 ## Author
 
 Onofan Prosper Ude
