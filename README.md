@@ -56,6 +56,20 @@ After launching the program, an interactive menu appears:
 
 Enter the corresponding number to perform an operation.
 
+## Screenshots
+
+### Screenshot 1
+![Contact Book](screenshot/contact-book.png)
+
+### Screenshot 2
+![Contact Book](screenshot/contact-book-1.png)
+
+### Screenshot 3
+![Contact Book](screenshot/contact-book-2.png)
+
+### Screenshot 4
+![Contact Book](screenshot/contact-book-3.png)
+
 ## Data Storage
 
 The application uses JSON-based file storage to preserve contact information between sessions.
